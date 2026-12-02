@@ -1,2 +1,3 @@
 # Kahoot-Awnser-Tool
-The is the V1 i can make mistakes. This Tool gives you the correct awnser to a quiz via the pin/id of the game.
+
+Kahoot Answer Assistant loads the author's marked answers when Kahoot shares the quiz, and shows them in green. Paste a quiz link, a quiz ID, or a game PIN.A shared quiz or challenge link returns the official key, including multiple choice, true/false, type-an-answer, jumble order, and sliders. A live PIN usually does not include the key, because the lobby response has no answer list and the app does not join the game. In that case, paste the question for an AI suggestion. Those answers are labeled AI Suggested, not official.Also available as an unpacked Manifest V3 Chrome extension.
